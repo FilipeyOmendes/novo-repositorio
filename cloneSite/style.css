@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #071414;
+    height: 8vh;
+}
+
+body {
+    background: #071414 no-repeat center center;
+    background-size: cover;
+
+}
+
+h1{
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+p {
+    display: flex;
+    margin-top: 5%;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.destaque-cor {
+    color: #00E909;
+}
+
+.corpo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center; 
+
+}
+
+
+.layout-botoes {
+    display: flex;
+    justify-content: center; /* Centraliza o grupo na tela */
+    align-items: center;     /* Alinha os centros dos círculos na mesma linha */
+    gap: 40px;               /* Espaçamento entre os círculos */
+    width: 100%;
+    margin-top: 50px;
+  }
+
+  /* Seu botão principal (mantive suas propriedades) */
+  .botao-circular {
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    background-color: #142020;
+    color: white;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0; /* Impede que o botão diminua se a tela for pequena */
+  }
+
+  /* Estilo dos botões menores */
+  .btn-menor {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background: #172828;
+    transition: transform 0.3s ease;
+
+    color: white;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    transition: transform 0.3s;
+
+    font-size: 20px;        /* Ajuste este valor conforme necessário */
+    font-weight: bold;      /* Deixa o texto mais espesso e visível */
+  }
+
+.botao-circular img {
+    width: 50px;        /* Tamanho da imagem */
+    height: 50px;
+    margin-bottom: 10px; /* Espaço entre a imagem e o texto */
+    border-radius: 50%;
+}
+
+.menu-botoes {
+    display: flex;       /* Alinha os itens em linha */
+    gap: 15px;           /* Espaçamento entre os botões */
+    margin-top: 20px;
+  }
+
+  .btn-pequeno {
+    width: 30px;
+    height: 30px;
+    
+    /* Transforma em círculo */
+    border-radius: 50%;
+    
+    /* Estética básica */
+    border: 1px solid #333;
+    background-color: #00E909;
+    cursor: pointer;
+  }
+
+  .botoes-segundos {
+    display: flex;       /* Alinha os itens em linha */
+    gap: 50px;           /* Espaçamento entre os botões */
+    margin-top: 40px;
+  }
+
+  .btn-segundos {
+    width: 60px;
+    height: 60px;
+    
+    /* Transforma em círculo */
+    border-radius: 50%;
+    
+    /* Estética básica */
+    border: 10px solid #142020;
+    background-color: #00E909;
+    cursor: pointer;
+  }
